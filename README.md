@@ -309,6 +309,7 @@ A structured 54-day journey focused on improving Data Structures, Algorithms, pr
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0086-partition-list) |
+| [0125-valid-palindrome](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0125-valid-palindrome) |
 | [0148-sort-list](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0202-happy-number) |
@@ -344,6 +345,7 @@ A structured 54-day journey focused on improving Data Structures, Algorithms, pr
 | [0093-restore-ip-addresses](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0115-distinct-subsequences) |
+| [0125-valid-palindrome](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0127-word-ladder) |
 | [0132-palindrome-partitioning-ii](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0132-palindrome-partitioning-ii) |
