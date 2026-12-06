@@ -196,6 +196,7 @@ A structured 54-day journey focused on improving Data Structures, Algorithms, pr
 | [1929-concatenation-of-array](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1929-concatenation-of-array) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2097-valid-arrangement-of-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -753,6 +754,7 @@ A structured 54-day journey focused on improving Data Structures, Algorithms, pr
 | [1202-smallest-string-with-swaps](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2097-valid-arrangement-of-pairs) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Iterator
@@ -1090,20 +1092,24 @@ A structured 54-day journey focused on improving Data Structures, Algorithms, pr
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2097-valid-arrangement-of-pairs) |
 | [2508-add-edges-to-make-degrees-of-all-nodes-even](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2508-add-edges-to-make-degrees-of-all-nodes-even) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Eulerian Circuit
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Path
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2097-valid-arrangement-of-pairs) |
 ## Semi-Eulerian Graph
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2097-valid-arrangement-of-pairs) |
 ## Data Stream
 |  |
 | ------- |
