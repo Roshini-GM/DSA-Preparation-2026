@@ -332,6 +332,7 @@ A structured 54-day journey focused on improving Data Structures, Algorithms, pr
 | [1679-max-number-of-k-sum-pairs](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1768-merge-strings-alternately) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3983-subsequence-after-one-replacement](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/3983-subsequence-after-one-replacement) |
 ## Sweep Line
 |  |
 | ------- |
@@ -418,6 +419,7 @@ A structured 54-day journey focused on improving Data Structures, Algorithms, pr
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
