@@ -194,6 +194,7 @@ A structured 54-day journey focused on improving Data Structures, Algorithms, pr
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
 | [1929-concatenation-of-array](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -335,6 +336,7 @@ A structured 54-day journey focused on improving Data Structures, Algorithms, pr
 | [0986-interval-list-intersections](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/0986-interval-list-intersections) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1768-merge-strings-alternately) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3983-subsequence-after-one-replacement](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/3983-subsequence-after-one-replacement) |
 ## Sweep Line
@@ -413,6 +415,7 @@ A structured 54-day journey focused on improving Data Structures, Algorithms, pr
 | [1768-merge-strings-alternately](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1768-merge-strings-alternately) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2223-sum-of-scores-of-built-strings) |
 | [2296-design-a-text-editor](https://github.com/Roshini-GM/DSA-Preparation-2026/tree/master/2296-design-a-text-editor) |
